@@ -24,28 +24,13 @@ Security engineer with a practical SOC mindset and a bias for clear, useful outc
 
 ## Core craft
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+| SOC operations | Threat detection |
+| --- | --- |
+| Triage, investigation, escalation, and disciplined handoffs that keep response work calm and repeatable. | Detection logic, log analysis, alert quality, and threat-informed thinking that reduce noise without hiding risk. |
 
-<strong>SOC operations</strong><br>
-Triage, investigation, escalation, and disciplined handoffs that keep response work calm and repeatable.
-
-<strong>Threat detection</strong><br>
-Detection logic, log analysis, alert quality, and threat-informed thinking that reduce noise without hiding risk.
-
-    </td>
-    <td width="50%" valign="top">
-
-<strong>Incident response</strong><br>
-Evidence-led containment, scoping, root-cause analysis, and lessons that improve the next response.
-
-<strong>Security automation</strong><br>
-Python tooling for enrichment, workflow support, repeatable checks, and defensive operations.
-
-    </td>
-  </tr>
-</table>
+| Incident response | Security automation |
+| --- | --- |
+| Evidence-led containment, scoping, root-cause analysis, and lessons that improve the next response. | Python tooling for enrichment, workflow support, repeatable checks, and defensive operations. |
 
 ## Toolkit
 
